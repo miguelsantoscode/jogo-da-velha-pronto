@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+body{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    font-family: "Nosifer", serif;
+}
+
+h1{
+    font-family: "Nosifer", serif;
+}
+
+.square{
+    width: 100px;
+    height: 100px;
+    background-color: beige;
+    border: 1px solid gray;
+    display: inline-block;
+    
+}
+.o{
+
+    position: relative;
+
+}
+.o:after{
+position: absolute;
+content:  "\1F535";
+font-size: 50px;
+line-height: 100px;
+top: 0;
+bottom: 0;
+left: 0;
+right: 0;
+}
+
+.x{
+
+    position: relative;
+    background-color: lightgray; color: blue;
+
+
+}
+.x:after{
+position: absolute;
+content:  "\274C";
+font-size: 50px;
+line-height: 100px;
+top: 0;
+bottom: 0;
+left: 0;
+right: 0;
+color: blue;
+
+}
+.reset{
+    padding: 9px;
+    font-size: 16;
+    font-weight: bold;
+    margin-top: 10px;
+    border-radius: 17px ;
+    width: 8em;
+    cursor: pointer;
+    border: none;
+     font-family: Arial, Helvetica, sans-serif;
+}
+.reset:hover{
+    background-color: lightgray;
+}
